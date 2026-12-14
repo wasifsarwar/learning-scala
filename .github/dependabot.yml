@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "sbt"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
+    groups:
+      sbt-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
